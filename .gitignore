@@ -1,0 +1,9 @@
+
+# ignore virtual env
+venv/
+
+models/
+*.keras
+*.h5
+*.pth
+
